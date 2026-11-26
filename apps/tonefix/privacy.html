@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>ToneFix Privacy Policy</title>
+<meta name="description" content="Privacy policy for ToneFix, an Android writing app by Gulshid Zada. Explains how your text is sent to Gemini, what is stored with your anonymous account, and how to contact us.">
+<link rel="canonical" href="https://gulshid.github.io/apps/apps/tonefix/privacy.html">
+<meta name="robots" content="index, follow">
+<meta property="og:type" content="article">
+<meta property="og:title" content="ToneFix Privacy Policy">
+<meta property="og:description" content="How ToneFix handles your text, account data and notifications.">
+<meta property="og:url" content="https://gulshid.github.io/apps/apps/tonefix/privacy.html">
+<meta property="og:image" content="https://gulshid.github.io/apps/apps/tonefix/og-image.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0A2540">
+<link rel="icon" type="image/png" href="images/icon.png">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap">
+<style>
+:root {
+  --bg: #F4F7FB;
+  --surface: #FFFFFF;
+  --ink: #0A2540;
+  --ink-soft: #546E8A;
+  --accent: #1652F0;
+  --line: rgba(10, 37, 64, 0.12);
+  color-scheme: light;
+}
+*, *::before, *::after { box-sizing: border-box; }
+body {
+  margin: 0; background: var(--bg); color: var(--ink);
+  font-family: "Poppins", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  font-size: 16px; line-height: 1.7; -webkit-font-smoothing: antialiased; overflow-x: clip;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+}
+main { max-width: 760px; margin-inline: auto; padding-block: 48px 64px; }
+h1, h2 { letter-spacing: -0.02em; text-wrap: balance; margin: 0; }
+h1 { font-size: clamp(1.9rem, 5vw, 2.5rem); line-height: 1.15; font-weight: 700; }
+h2 { font-size: 1.15rem; margin-top: 34px; font-weight: 600; }
+p, li { color: var(--ink); }
+p + p { margin-top: 12px; }
+ul { padding-left: 1.2em; margin: 12px 0 0; }
+li + li { margin-top: 6px; }
+a { color: var(--accent); font-weight: 600; }
+.back { display: inline-flex; gap: 8px; text-decoration: none; font-weight: 600; color: var(--ink-soft); margin-bottom: 24px; }
+.meta { color: var(--ink-soft); margin-top: 12px; }
+.card { background: var(--surface); border: 1px solid var(--line); border-radius: 20px; padding: 24px 26px; margin-top: 28px; }
+table { width: 100%; border-collapse: collapse; margin-top: 12px; font-size: .94rem; display: block; overflow-x: auto; }
+th, td { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--line); vertical-align: top; }
+th { color: var(--ink-soft); font-weight: 600; }
+:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; border-radius: 6px; }
+</style>
+</head>
+<body>
+<main>
+  <a class="back" href="index.html">&larr; ToneFix</a>
+  <h1>ToneFix Privacy Policy</h1>
+  <p class="meta">Last updated: 26 November 2026</p>
+
+  <div class="card">
+    <p>ToneFix is developed by Gulshid Zada. This policy explains what happens to the text you enter, which account data the app uses, and how to contact us. Please read it together with Google's privacy policy for Gemini.</p>
+  </div>
+
+  <h2>1. Your text and the Gemini API</h2>
+  <p>To rewrite a message, ToneFix sends the text you enter, along with the tone and intensity you choose, to Google's Gemini API. The same applies to alternatives, tone recommendations, language detection and translation. Rewrites therefore need an internet connection. Google processes this text under its own terms for the Gemini API. Please avoid entering information you do not want processed by that service.</p>
+
+  <h2>2. Account and stored data</h2>
+  <p>When you use features that save data, ToneFix creates an anonymous account for you on Google Firebase. It does not ask for your name, email address or password. The account is identified by an anonymous user ID. The following are stored in Firebase Cloud Firestore under that ID:</p>
+  <ul>
+    <li>Your rewrite history</li>
+    <li>Your favourite phrases</li>
+    <li>Your snippets (saved templates)</li>
+    <li>Your custom tones</li>
+  </ul>
+  <p>Some stored items contain the text you rewrote, so treat the history and snippets as you would any saved text.</p>
+
+  <h2>3. Feedback</h2>
+  <p>If you send a bug report or feature request from inside the app, the message is stored in Firestore with your anonymous user ID, the type of feedback, the app version, your platform and the time you sent it. We use this information to fix problems and plan improvements.</p>
+
+  <h2>4. Usage statistics on your device</h2>
+  <p>The Analytics screen counts your tone usage, such as how often you use each tone and how many rewrites you have made. These counts are stored on your device and are not sent to us.</p>
+
+  <h2>5. Notifications</h2>
+  <p>ToneFix uses Firebase Cloud Messaging to deliver notifications, and it can show a daily reminder on your device if you turn it on. Notification settings are stored on your device.</p>
+
+  <h2>6. Crash reports</h2>
+  <p>ToneFix can send crash reports to Sentry. Crash reporting is only active in builds configured with a Sentry key. Personal information collection is turned off, and reports use an anonymous ID.</p>
+
+  <h2>7. Voice input</h2>
+  <p>When you use voice to tone, ToneFix uses your phone's speech recognition to turn your speech into text. Depending on your phone and its settings, the speech recognition service may be provided by your phone manufacturer or by Google. The microphone is used only when you start voice input.</p>
+
+  <h2>8. Sharing text into ToneFix</h2>
+  <p>You can send text to ToneFix from another app using Android's Share menu. ToneFix only reads the text you share, and only when you choose to share it.</p>
+
+  <h2>9. Advertising and tracking</h2>
+  <p>ToneFix contains no advertising SDKs. We do not use your data to show ads and we do not track you across other apps or websites.</p>
+
+  <h2>10. Your choices</h2>
+  <p>You can delete individual history items, favourites, snippets and custom tones from inside the app. To ask us to delete the data stored under your anonymous account, or to ask any question about your data, email us at the address below.</p>
+
+  <h2>11. Changes to this policy</h2>
+  <p>If this policy changes, the updated version will be posted on this page with a new "Last updated" date.</p>
+
+  <h2>12. Contact</h2>
+  <p>For questions about this policy, email <a href="mailto:gulshidzada4@gmail.com">gulshidzada4@gmail.com</a>. Your email address is shown here as text so you can copy it.</p>
+</main>
+</body>
+</html>

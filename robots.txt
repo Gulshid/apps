@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://gulshid.github.io/fittrack/sitemap.xml
+Sitemap: https://gulshid.github.io/apps/sitemap.xml
