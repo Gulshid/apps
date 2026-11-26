@@ -3,13 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Gulshid Zada: FitTrack and Berry Dash Apps</title>
-<meta name="description" content="Android apps by Gulshid Zada: FitTrack, a calorie tracker with an AI nutrition coach, Berry Dash, an endless runner game, and Smart Todo, a task manager that understands plain text. Get them on Google Play.">
+<title>Gulshid Zada: FitTrack, Berry Dash, Smart Todo and ToneFix Apps</title>
+<meta name="description" content="Android apps by Gulshid Zada: FitTrack, a calorie tracker with an AI nutrition coach, Berry Dash, an endless runner game, Smart Todo, a task manager that understands plain text, and ToneFix, which rewrites your messages in the tone you choose. Get them on Google Play.">
 <link rel="canonical" href="https://gulshid.github.io/apps/">
 <meta name="robots" content="index, follow">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Gulshid Zada">
-<meta property="og:title" content="Gulshid Zada: FitTrack and Berry Dash Apps">
+<meta property="og:title" content="Gulshid Zada: FitTrack, Berry Dash, Smart Todo and ToneFix Apps">
 <meta property="og:description" content="Android apps by Gulshid Zada: FitTrack, a calorie tracker with an AI nutrition coach, and Berry Dash, an endless runner game.">
 <meta property="og:url" content="https://gulshid.github.io/apps/">
 <meta property="og:image" content="https://gulshid.github.io/apps/og-image.jpg">
@@ -17,8 +17,8 @@
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="FitTrack and Berry Dash app icons on a dark green background">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Gulshid Zada: FitTrack and Berry Dash Apps">
-<meta name="twitter:description" content="Android apps by Gulshid Zada: FitTrack, a calorie tracker, and Berry Dash, an endless runner game.">
+<meta name="twitter:title" content="Gulshid Zada: FitTrack, Berry Dash, Smart Todo and ToneFix Apps">
+<meta name="twitter:description" content="Android apps by Gulshid Zada: FitTrack, a calorie tracker, Berry Dash, an endless runner game, and ToneFix, a message tone rewriter.">
 <meta name="twitter:image" content="https://gulshid.github.io/apps/og-image.jpg">
 <meta name="theme-color" content="#09110D">
 <link rel="icon" type="image/svg+xml" href="images/logo.svg">
@@ -74,6 +74,18 @@
             "operatingSystem": "Android",
             "applicationCategory": "ProductivityApplication",
             "downloadUrl": "https://play.google.com/store/apps/details?id=com.gulshid.mytodoapp"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "url": "https://gulshid.github.io/apps/#tonefix",
+          "item": {
+            "@type": "SoftwareApplication",
+            "name": "ToneFix",
+            "operatingSystem": "Android",
+            "applicationCategory": "ProductivityApplication",
+            "downloadUrl": "https://play.google.com/store/apps/details?id=com.gulshid.tonefix"
           }
         }
       ]
@@ -159,6 +171,8 @@ img { display: block; max-width: 100%; }
 .todo li svg { color: #2EC9B5; }
 .todo .store { background: #E6FAF7; color: #0F1F26; }
 .todo .details:hover { color: #2EC9B5; }
+.app.tone { --accent: linear-gradient(90deg, #7C83FF, #29B6E5); }
+.tone li svg { color: #7C83FF; }
 .app-top { display: flex; align-items: center; gap: 18px; }
 .app-icon { width: 84px; height: 84px; border-radius: 24px; flex: 0 0 auto; overflow: hidden; background: var(--green-deep); box-shadow: 0 16px 30px -16px rgba(0,0,0,.6); }
 .app-icon img { width: 100%; height: 100%; object-fit: cover; }
@@ -234,9 +248,9 @@ footer { margin-top: 64px; padding-block: 34px 44px; border-top: 1px solid var(-
   <div>
     <span class="eyebrow">Android apps</span>
     <h1 id="hero-title">Apps for your <em>health</em> and your downtime.</h1>
-    <p class="lede">Two apps by Gulshid Zada. FitTrack helps you track calories, nutrition and fitness. Berry Dash is an endless runner with five candy worlds. Both are on Google Play.</p>
+    <p class="lede">Three apps by Gulshid Zada. FitTrack helps you track calories, nutrition and fitness. Berry Dash is an endless runner with five candy worlds. Smart Todo reads plain text to set your tasks. ToneFix rewrites your messages in the tone you choose. All are on Google Play.</p>
     <ul class="stats" aria-label="Summary">
-      <li>2 apps on Google Play</li>
+      <li>3 apps on Google Play</li>
       <li>Android</li>
       <li>Separate privacy policy for each app</li>
     </ul>
@@ -324,6 +338,27 @@ footer { margin-top: 64px; padding-block: 34px 44px; border-top: 1px solid var(-
         </a>
         <a class="details" href="apps/smart-todo/">See Smart Todo
           <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </div>
+    </article>
+    <article class="app tone" id="tonefix" aria-labelledby="tone-title">
+      <div class="app-top">
+        <div class="app-icon"><img src="apps/tonefix/images/icon.svg" width="84" height="84" alt="ToneFix app icon"></div>
+        <div>
+          <span class="tag">Writing</span>
+          <h3 id="tone-title">ToneFix</h3>
+        </div>
+      </div>
+      <p class="app-desc">Rewrite your emails, messages and posts in the tone you choose, such as friendly, formal or confident, at the intensity you set.</p>
+      <ul>
+        <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l4 4 10-10"/></svg>Built-in tones and custom tones you create yourself.</li>
+        <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l4 4 10-10"/></svg>Works in English, Urdu, Arabic, French and Spanish.</li>
+        <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l4 4 10-10"/></svg>Voice input, batch rewrite, saved snippets and past rewrites.</li>
+      </ul>
+      <div class="app-actions">
+        <a class="store" href="https://play.google.com/store/apps/details?id=com.gulshid.tonefix" target="_blank" rel="noopener">
+          <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4.2 2.4 13.6 12 4.2 21.6c-.3-.2-.5-.6-.5-1V3.4c0-.4.2-.8.5-1zM15 10.6l2.5-2.5 3.9 2.2c.8.5.8 1.3 0 1.8l-3.9 2.2L15 13.4 12.7 12 15 10.6zM5 2.1l9.2 5.2-2.5 2.5L5 2.1zm0 19.8 6.7-7.4 2.5 2.5L5 21.9z"/></svg>
+          <span><small>Get it on</small><strong>Google Play</strong></span>
+        </a>
       </div>
     </article>
   </div>
